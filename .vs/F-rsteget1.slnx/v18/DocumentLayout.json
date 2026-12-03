@@ -3,6 +3,26 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\user\\desktop\\f\u00F6rsteget spel\\spelet\\f-rsteget1\\assets\\scripts\\npccompanionai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\npccompanionai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\user\\desktop\\f\u00F6rsteget spel\\spelet\\f-rsteget1\\assets\\scripts\\npcproximitytest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\npcproximitytest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\Assets\\Scripts\\TestTalkE.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\TestTalkE.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\user\\desktop\\f\u00F6rsteget spel\\spelet\\f-rsteget1\\assets\\scripts\\npctalkandpatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\npctalkandpatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\user\\desktop\\f\u00F6rsteget spel\\spelet\\f-rsteget1\\assets\\scripts\\simplepatroldialogue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\simplepatroldialogue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\user\\desktop\\f\u00F6rsteget spel\\spelet\\f-rsteget1\\assets\\scripts\\simplepatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\simplepatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -19,6 +39,72 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "NPCCompanionAI.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\Assets\\Scripts\\NPCCompanionAI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NPCCompanionAI.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\Assets\\Scripts\\NPCCompanionAI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NPCCompanionAI.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAkwNEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T13:03:30.163Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NpcProximityTest.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\Assets\\Scripts\\NpcProximityTest.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NpcProximityTest.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\Assets\\Scripts\\NpcProximityTest.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NpcProximityTest.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T12:16:16.026Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TestTalkE.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\Assets\\Scripts\\TestTalkE.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TestTalkE.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\Assets\\Scripts\\TestTalkE.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TestTalkE.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T12:10:58.805Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NPCTalkAndPatrol.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\Assets\\Scripts\\NPCTalkAndPatrol.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NPCTalkAndPatrol.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\Assets\\Scripts\\NPCTalkAndPatrol.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NPCTalkAndPatrol.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAswMUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:47:26.723Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SimplePatrolDialogue.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\Assets\\Scripts\\SimplePatrolDialogue.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SimplePatrolDialogue.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\Assets\\Scripts\\SimplePatrolDialogue.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SimplePatrolDialogue.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAkwKwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T11:28:20.44Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "SimplePatrol.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\F\u00F6rsteget Spel\\Spelet\\F-rsteget1\\Assets\\Scripts\\SimplePatrol.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\SimplePatrol.cs",
@@ -27,7 +113,6 @@
               "ViewState": "AgIAABMAAAAAAAAAAAAkwDAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T13:09:57.082Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
